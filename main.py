@@ -4,8 +4,8 @@ import os
 from pathlib import Path
 
 LINE = (
-    "In 2030, my fridge will order groceries, my car will drive itself, "
-    "and I'll still be looking for my keys in the same coat pocket."
+    "In 2030, the robot barista will spell my name right, remember my "
+    "order, and still ask every morning if I want the loyalty program."
 )
 
 
